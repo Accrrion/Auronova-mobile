@@ -1,0 +1,7 @@
+{
+  "name": "Auronova Add-ons",
+  "description": "Offline-first Minecraft Bedrock add-on creator with strict local engine orchestration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
