@@ -1,1 +1,0 @@
-# Auronova-mobile
